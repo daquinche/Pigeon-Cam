@@ -12,7 +12,7 @@ A low-cost, motion-triggered camera trap for recording visits of urban feral pig
 
 No flash is used, so the birds are not disturbed.
 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d6fe238e-ced3-4f67-ae73-03ceb7c3e29d" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/d6fe238e-ced3-4f67-ae73-03ceb7c3e29d" />
 The device in use on the balcony, with a pigeon on the ledge in front of it.
 
 
