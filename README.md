@@ -1,4 +1,4 @@
-# Balcony Pigeon Camera Trap (ESP32-CAM + PIR)
+# Balcony Pigeon Camera (ESP32-CAM + PIR)
 
 A low-cost, motion-triggered camera trap for recording visits of urban feral pigeons (*Columba livia*) to a balcony. Built as a pilot for testing automated, unattended behavioural data collection in free-living birds.
 
